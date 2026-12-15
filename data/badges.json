@@ -1,5 +1,13 @@
 [
   {
+    "titulo": "Build with the Managed Agents API on Gemini Platform",
+    "img": "https://cdn.qwiklabs.com/gkHmg7WiwCbCKXoI9HoRj1hrJdtWKpxTzxm9XNZvq2k%3D",
+    "fecha": "2026-12-08",
+    "url": "https://www.skills.google/public_profiles/36fdb0e1-891c-4dc5-aef1-d89aecc3dd45/badges/30190429",
+    "desc": "Aprende a integrar agentes virtuales y flujos de trabajo avanzados utilizando la API de Agentes Administrados en la plataforma Gemini de Google Cloud.",
+    "desc_en": "Learn to integrate virtual agents and advanced workflows using the Managed Agents API on the Google Cloud Gemini platform."
+  },
+  {
     "titulo": "Build Agent Skills with Google",
     "img": "https://cdn.qwiklabs.com/0fvA7Fn0Cgfa809FpmJqzgoWFzcoqbMExyFK4EXtink%3D",
     "fecha": "2026-11-02",
@@ -38,13 +46,5 @@
     "url": "https://www.skills.google/public_profiles/36fdb0e1-891c-4dc5-aef1-d89aecc3dd45/badges/28857446",
     "desc": "Aprende a formular estrategias para agentes de IA, diseñando flujos de trabajo inteligentes y prototipando soluciones avanzadas en Google Cloud.",
     "desc_en": "Learn to formulate AI agent strategies, designing intelligent workflows and prototyping advanced solutions on Google Cloud."
-  },
-  {
-    "titulo": "Liftoff with Google Antigravity: Build a Video Game with AI",
-    "img": "https://cdn.qwiklabs.com/EFL7AcbV2amQv8yN4CrrUqA3CNKOBzwBBbZxCsqtwVo%3D",
-    "fecha": "2026-10-04",
-    "url": "https://www.skills.google/public_profiles/36fdb0e1-891c-4dc5-aef1-d89aecc3dd45/badges/28644098",
-    "desc": "Aprende a integrar herramientas de inteligencia artificial y servicios de Google Cloud para conceptualizar y desarrollar un videojuego desde cero.",
-    "desc_en": "Learn to integrate artificial intelligence tools and Google Cloud services to conceptualize and develop a video game from scratch."
   }
 ]
