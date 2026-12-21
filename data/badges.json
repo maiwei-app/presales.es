@@ -1,5 +1,21 @@
 [
   {
+    "titulo": "Evaluate Generative and Agentic Systems",
+    "img": "https://cdn.qwiklabs.com/C3qRPeJ50t%2FMctCT5rX0x3ey7x%2BAntu7d7o0VqqasoA%3D",
+    "fecha": "2026-12-17",
+    "url": "https://www.skills.google/public_profiles/36fdb0e1-891c-4dc5-aef1-d89aecc3dd45/badges/30397761",
+    "desc": "Aprende a evaluar sistemas de IA generativa y agentes mediante métricas clave, marcos de trabajo y pruebas de rendimiento para garantizar resultados precisos y seguros.",
+    "desc_en": "Learn to evaluate generative AI and agentic systems using key metrics, frameworks, and performance testing to ensure accurate and secure outcomes."
+  },
+  {
+    "titulo": "Build with the Managed Agents API on Gemini Platform",
+    "img": "https://cdn.qwiklabs.com/gkHmg7WiwCbCKXoI9HoRj1hrJdtWKpxTzxm9XNZvq2k%3D",
+    "fecha": "2026-12-08",
+    "url": "https://www.skills.google/public_profiles/36fdb0e1-891c-4dc5-aef1-d89aecc3dd45/badges/30190429",
+    "desc": "Domina el desarrollo de aplicaciones inteligentes utilizando la Managed Agents API en la plataforma Gemini para crear agentes conversacionales escalables y eficaces.",
+    "desc_en": "Master the development of intelligent applications using the Managed Agents API on the Gemini platform to build scalable and effective conversational agents."
+  },
+  {
     "titulo": "Build Agent Skills with Google",
     "img": "https://cdn.qwiklabs.com/0fvA7Fn0Cgfa809FpmJqzgoWFzcoqbMExyFK4EXtink%3D",
     "fecha": "2026-11-02",
@@ -30,21 +46,5 @@
     "url": "https://www.skills.google/public_profiles/36fdb0e1-891c-4dc5-aef1-d89aecc3dd45/badges/28921085",
     "desc": "Aprende a ajustar, evaluar y refinar el comportamiento de agentes de IA utilizando herramientas avanzadas de Google Cloud para mejorar su precisión y rendimiento.",
     "desc_en": "Learns to tune, evaluate, and refine AI agent behavior using advanced Google Cloud tools to improve accuracy and performance."
-  },
-  {
-    "titulo": "Agentic Strategy: Discover, Design, and Prototype",
-    "img": "https://cdn.qwiklabs.com/Le23reG%2BNxUtqmllWHQshNJ4Bf8NsKMaLgUZ8T25WgA%3D",
-    "fecha": "2026-10-14",
-    "url": "https://www.skills.google/public_profiles/36fdb0e1-891c-4dc5-aef1-d89aecc3dd45/badges/28857446",
-    "desc": "Aprende a formular estrategias para agentes de IA, diseñando flujos de trabajo inteligentes y prototipando soluciones avanzadas en Google Cloud.",
-    "desc_en": "Learn to formulate AI agent strategies, designing intelligent workflows and prototyping advanced solutions on Google Cloud."
-  },
-  {
-    "titulo": "Liftoff with Google Antigravity: Build a Video Game with AI",
-    "img": "https://cdn.qwiklabs.com/EFL7AcbV2amQv8yN4CrrUqA3CNKOBzwBBbZxCsqtwVo%3D",
-    "fecha": "2026-10-04",
-    "url": "https://www.skills.google/public_profiles/36fdb0e1-891c-4dc5-aef1-d89aecc3dd45/badges/28644098",
-    "desc": "Aprende a integrar herramientas de inteligencia artificial y servicios de Google Cloud para conceptualizar y desarrollar un videojuego desde cero.",
-    "desc_en": "Learn to integrate artificial intelligence tools and Google Cloud services to conceptualize and develop a video game from scratch."
   }
 ]
